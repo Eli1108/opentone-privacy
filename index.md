@@ -18,7 +18,7 @@ Die App hat keine Internet-Berechtigung, keine Werbung, kein Tracking, keine Ana
 kein Benutzerkonto.
 
 ### Wer ist verantwortlich?
-Eli1108 (Entwickler von OpenTone)  
+Elias Rupp, Grafenberg, Österreich (Entwickler und Medieninhaber von OpenTone)  
 E-Mail: opentone.app@gmail.com
 
 OpenTone ist ein privates, nicht-kommerzielles Projekt.
@@ -105,7 +105,7 @@ OpenTone collects **no** data. Everything you set up in the app stays **on your 
 The app has no internet permission, no ads, no tracking, no analytics and no user account.
 
 ### Who is responsible?
-Eli1108 (developer of OpenTone)  
+Elias Rupp, Grafenberg, Austria (developer and owner of OpenTone)  
 Email: opentone.app@gmail.com
 
 OpenTone is a private, non-commercial project.
